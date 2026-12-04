@@ -1,0 +1,6 @@
+SELECT Id FROM Decimals WHERE Small > 10 ORDER BY Id;
+SELECT Id FROM Decimals WHERE Small < 0 ORDER BY Id;
+SELECT Id FROM Decimals WHERE Small IS NULL ORDER BY Id;
+SELECT Id FROM Decimals WHERE Small = 0 ORDER BY Id;
+SELECT Id FROM Decimals WHERE Small > 0 AND Small < 10 ORDER BY Id;
+SELECT Small FROM Decimals ORDER BY Id;
